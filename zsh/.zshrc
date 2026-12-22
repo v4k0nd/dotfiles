@@ -79,11 +79,14 @@ export ZSH="$HOME/.oh-my-zsh"
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(git
+          gh
+          pip
           golang
           rust
           docker docker-compose vscode aws nmap
           fzf
-          zsh-autosuggestions history-substring-search command-not-found zsh-syntax-highlighting
+          zsh-autosuggestions history-substring-search command-not-found 
+          # zsh-syntax-highlighting zsh-completions
 )
 
 export PATH="/home/krisz/.local/bin:$PATH"
