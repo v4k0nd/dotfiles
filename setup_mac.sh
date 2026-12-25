@@ -29,7 +29,15 @@ brew install \
     lazygit lazydocker \
     ipinfo \
     hurl \
-    tealdeer
+    tealdeer \
+    croc exiftool rclone imagemagick \
+    qlmarkdown
+    
+brew install --cask tailscale-app \
+        vorssaint \
+        localsend \
+        iina \
+        visual-studio-code
 
 # PROGRAMMING
 
